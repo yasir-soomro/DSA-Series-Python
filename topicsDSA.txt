@@ -1,0 +1,49 @@
+Phase 1: Foundation – Core DSA & Programming Skills (2–3 months)
+
+Goal: Be comfortable with basic data structures, problem-solving, and coding logic.
+
+Topics to Cover
+
+Arrays & Strings
+
+Basics, two-pointer technique, sliding window
+
+Frequency counting, prefix sums
+
+Linked Lists
+
+Singly, doubly, operations (reverse, detect loop)
+
+Stacks & Queues
+
+Implementations, monotonic stacks, circular queues
+
+Hashing / Hash Maps
+
+Frequency maps, sets, sliding window optimization
+
+Recursion
+
+Backtracking, recursion patterns
+
+Trees
+
+Binary trees, traversal (DFS, BFS), binary search trees
+
+Heaps / Priority Queues
+
+Min-heap, max-heap, heapify
+
+Graphs (Basic)
+
+DFS, BFS, adjacency list, cycle detection
+
+Basic Sorting & Searching
+
+Binary search, merge sort, quick sort
+
+Practice Platforms:
+
+LeetCode, GeeksforGeeks, Codeforces (Easy → Medium problems first)
+
+Phase

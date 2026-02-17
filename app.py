@@ -8,17 +8,17 @@
 # The O in time complexity is from Big-O notation
 
 n = 10
-print(n)
+print(n)   # constant time O(1)
 
 for i in range(0,n):
-    print("Hello",n)
+    print("Hello",n)   # Linear time O(n)
 
 for j in range(0 , n):
     for k in range(0,n):
-        print("dsa in python",n)
+        print("dsa in python",n)   # Quadratic time O(n²)
 
 while (n >= 1):
-    print('afzal soomro',n)
+    print('afzal soomro',n)    # Logaritmic time O(log n)   
     n = n //2
 
 
