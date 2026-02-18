@@ -283,3 +283,7 @@ Time complexity is about:
 It is the mathematical way to measure program growth behavior.
 
 If
+
+For Arrays → indexing, traversal, insert/delete, searching
+
+For SLL → nodes, next pointer, head, tail, traversal, insertion, deletion
